@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-quick-notes",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Keep your own notes and todos beside each thread, in its side panel. Markdown renders live, ⌘⇧L turns lines into a checklist, and every change saves on its own. It adds one Notes tab and nothing else: no buttons, menus or floating windows. Agents never see your notes.",
   "keywords": [
     "bb-plugin",
@@ -12,7 +12,10 @@
     "side-panel"
   ],
   "license": "MIT",
-  "author": "Alexander Klimetschek",
+  "author": {
+    "name": "Alexander Klimetschek",
+    "url": "https://github.com/alexkli"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/alexkli/bb-plugin-quick-notes.git"
