@@ -1,4 +1,4 @@
-# Thread Notes (bb plugin)
+# Quick Notes (bb plugin)
 
 Your own notes and todos beside each [bb](https://getbb.app) thread, in its
 side panel. One **Notes** tab per thread, live markdown, and nothing else:
@@ -27,7 +27,7 @@ From bb's plugin store, or:
 
 ```sh
 bb marketplace add git:https://github.com/alexkli/bb-plugins.git@main
-bb plugin install thread-notes@alexkli
+bb plugin install quick-notes@alexkli
 ```
 
 Needs bb 0.50 or later.

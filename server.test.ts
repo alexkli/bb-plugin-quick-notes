@@ -4,7 +4,7 @@ import { createFakePluginHost, makeThreadResponse } from "@get-bb/plugin-sdk/tes
 import plugin from "./server";
 
 async function load() {
-  const { bb, harness } = createFakePluginHost({ pluginId: "thread-notes" });
+  const { bb, harness } = createFakePluginHost({ pluginId: "quick-notes" });
   await plugin(bb);
   return harness;
 }

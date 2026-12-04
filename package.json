@@ -1,6 +1,6 @@
 {
-  "name": "bb-plugin-thread-notes",
-  "version": "0.1.0",
+  "name": "bb-plugin-quick-notes",
+  "version": "0.2.0",
   "description": "Keep your own notes and todos beside each thread, in its side panel. Markdown renders live, ⌘⇧L turns lines into a checklist, and every change saves on its own. It adds one Notes tab and nothing else: no buttons, menus or floating windows. Agents never see your notes.",
   "keywords": [
     "bb-plugin",
@@ -15,9 +15,9 @@
   "author": "Alexander Klimetschek",
   "repository": {
     "type": "git",
-    "url": "https://github.com/alexkli/bb-plugin-thread-notes.git"
+    "url": "https://github.com/alexkli/bb-plugin-quick-notes.git"
   },
-  "homepage": "https://github.com/alexkli/bb-plugin-thread-notes#readme",
+  "homepage": "https://github.com/alexkli/bb-plugin-quick-notes#readme",
   "type": "module",
   "engines": {
     "bb": ">=0.50",
@@ -29,7 +29,7 @@
     "test": "tsx --test todo-commands.test.ts server.test.ts"
   },
   "bb": {
-    "name": "Thread Notes",
+    "name": "Quick Notes",
     "description": "Keep your own notes and todos beside each thread, in its side panel. Markdown renders live, ⌘⇧L turns lines into a checklist, and every change saves on its own. It adds one Notes tab and nothing else: no buttons, menus or floating windows. Agents never see your notes.",
     "branding": {
       "icon": "Edit"

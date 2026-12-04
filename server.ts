@@ -1,4 +1,4 @@
-// bb-plugin-thread-notes — backend.
+// bb-plugin-quick-notes — backend.
 //
 // One markdown note per thread, stored in bb.storage.kv under
 // `notes:<threadId>`. The frontend reads and writes it over RPC; every write

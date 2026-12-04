@@ -1,4 +1,4 @@
-// bb-plugin-thread-notes — frontend.
+// bb-plugin-quick-notes — frontend.
 //
 // A single fixed tab in each thread's right side panel: one live-markdown
 // note per thread, saved as you type. Nothing else is registered: no header
